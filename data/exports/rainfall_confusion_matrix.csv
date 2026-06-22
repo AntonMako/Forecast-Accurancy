@@ -1,0 +1,9 @@
+station_id,station_name,rainfall_hits,rainfall_misses,rainfall_false_alarms,rainfall_correct_negatives,probability_of_detection,false_alarm_ratio,critical_success_index,rainfall_accuracy_percentage
+3,Cape Town,17,1,1,35,0.944,0.056,0.895,96.296
+1,Johannesburg,15,3,1,35,0.833,0.062,0.789,92.593
+4,Durban,9,7,1,37,0.562,0.1,0.529,85.185
+5,Polokwane,11,1,2,40,0.917,0.154,0.786,94.444
+7,East London,9,5,0,40,0.643,0.0,0.643,90.741
+2,Bloemfontein,12,6,4,32,0.667,0.25,0.545,81.481
+8,Gqeberha,14,4,1,35,0.778,0.067,0.737,90.741
+6,Kimberley,15,2,4,33,0.882,0.211,0.714,88.889

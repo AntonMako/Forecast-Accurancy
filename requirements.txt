@@ -1,0 +1,9 @@
+pandas
+numpy
+requests
+matplotlib
+plotly
+streamlit
+jupyter
+ipykernel
+
